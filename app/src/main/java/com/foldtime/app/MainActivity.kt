@@ -75,7 +75,7 @@ class MainActivity : Activity() {
         panel.addView(text("PHONE NUMBER OR FACETIME LINK", 11f, Color.rgb(100, 112, 130), true))
         input = EditText(this).apply {
             hint = "+1 (___) ___-____ or paste link"
-            textSize = 15f; singleLine = false; minLines = 1; maxLines = 3
+            textSize = 15f; setSingleLine(false); minLines = 1; maxLines = 3
             setTextColor(Color.rgb(25, 35, 50)); setHintTextColor(Color.rgb(155, 164, 177))
             setPadding(0, dp(13), 0, dp(10)); background = null
             inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_URI
